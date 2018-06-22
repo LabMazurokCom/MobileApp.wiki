@@ -1,2 +1,2 @@
-### **ApplicationForCryptocurrency**
+### **Application For Cryptocurrency**
 
