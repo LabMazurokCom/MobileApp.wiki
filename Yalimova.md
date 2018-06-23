@@ -1,5 +1,7 @@
 ### **ApplicationForCryptocurrency**
 
+***
+
 In this application, we only read data from the _Bitfinex_ exchange.
 Getting the API in the file _BitfinexRouter.swift_. We set our URL address. In function, _asURLRequest()_, we call the method using the URL and path of the variable that contains the ending of the URL. Then we create a structure that will contain the answer to our query.
 
