@@ -5,12 +5,12 @@
 Для подключения к онлайн-биржам используется библиотека [Retrofit](http://square.github.io/retrofit/). Разобраться в её работе можно на примере кода: 
 ``` 
 retrofit = new Retrofit.Builder()
-                                .baseUrl("https://bittrex.com") //Базовая часть адреса
-                                .addConverterFactory(GsonConverterFactory.create()) //Конвертер, необходимый для преобразования JSON'а в объекты
-                                .build();
-                        getInterface = retrofit.create(GETinterface.class); //Создаем объект, при помощи которого будем выполнять запросы
-                        bittrexAPI = new BittrexAPI();
-                        bittrexAPI.execute();
+    .baseUrl("https://bittrex.com") //Базовая часть адреса
+    .addConverterFactory(GsonConverterFactory.create()) //Конвертер, необходимый для преобразования JSON'а в объекты
+    .build();
+  getInterface = retrofit.create(GETinterface.class); //Создаем объект, при помощи которого будем выполнять запросы
+  bittrexAPI = new BittrexAPI();
+  bittrexAPI.execute();
 ```
 Также используется интерфейс для выбора конкретной биржи и получаемых от нее данных.
 Для корректной работы приложения все действия происходят в [Асинхронных потоках](https://habr.com/post/124484/).
